@@ -1,0 +1,32 @@
+# Secrets & local environment
+.env
+*.env.local
+.streamlit/secrets.toml
+.env.*
+!.env.example
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Downloaded paper PDFs & generated index/artifacts (do not commit third-party PDFs)
+data/papers/*.pdf
+# Generated artifacts included in this ZIP; only commit those you may redistribute.
+# data/figures/*.png
+# data/index/
+!data/papers/.gitkeep
+!data/figures/.gitkeep
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local generated vector database
+data/index/chroma/
